@@ -1,0 +1,47 @@
+[
+  {
+    "id": "q01",
+    "question": "Quel est le montant du cautionnement provisoire ?",
+    "answer": "16 000,00 DHS",
+    "document": "AVIS_AO",
+    "page": 1,
+    "passage": "Le cautionnement provisoire est fixé comme suit : 16 000,00 DHS (Seize mille Dirhams)",
+    "type": "montant"
+  },
+  {
+    "id": "q02",
+    "question": "Quelle est l'estimation des coûts des prestations ?",
+    "answer": "800 040,00 DHS TTC",
+    "document": "AVIS_AO",
+    "page": 1,
+    "passage": "800 040,00 DHS (Huit cent mille quarante Dirhams)",
+    "type": "montant"
+  },
+  {
+    "id": "q03",
+    "question": "Quelle est l'estimation du coût de la maintenance ?",
+    "answer": "53 088,00 DHS TTC",
+    "document": "AVIS_AO",
+    "page": 1,
+    "passage": "53 088,00 DHS (Cinquante-trois mille quatre-vingt-huit Dirhams)",
+    "type": "montant"
+  },
+  {
+    "id": "q04",
+    "question": "Quel modèle de déclaration sur l'honneur est exigé ?",
+    "answer": "Le modèle 9-1 prévu par l'arrêté n°1689-23 du 14 hijja 1444 (3 juillet 2023)",
+    "document": "RC",
+    "page": 3,
+    "passage": "La déclaration sur l'honneur (selon le modèle 9-1 prévu par l'arrêté du Ministre délégué ... n°1689-23 ...)",
+    "type": "piece_administrative"
+  },
+  {
+    "id": "q05",
+    "question": "Quelle est l'ancienneté maximale de l'attestation fiscale ?",
+    "answer": "Moins d'un an",
+    "document": "RC",
+    "page": 3,
+    "passage": "délivrée depuis moins d'un an par le percepteur du lieu d'imposition",
+    "type": "delai"
+  }
+]

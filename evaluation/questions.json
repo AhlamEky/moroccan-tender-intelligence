@@ -43,5 +43,68 @@
     "page": 3,
     "passage": "délivrée depuis moins d'un an par le percepteur du lieu d'imposition",
     "type": "delai"
+  },
+  {
+    "id": "q06",
+    "question": "Quelle est l'ancienneté maximale de l'attestation de la Caisse nationale de sécurité sociale ?",
+    "answer": "Moins d'un an",
+    "document": "RC",
+    "page": 4,
+    "passage": "délivrée depuis moins d'un an par la Caisse nationale de sécurité sociale",
+    "type": "delai"
+  },
+  {
+    "id": "q07",
+    "question": "Quel modèle de certificat d'immatriculation au registre de commerce est demandé ?",
+    "answer": "Le modèle 9",
+    "document": "RC",
+    "page": 4,
+    "passage": "Une copie du certificat d'immatriculation au registre de commerce (modèle 9)",
+    "type": "piece_administrative"
+  },
+  {
+    "id": "q08",
+    "question": "Quels documents composent le dossier d'appel d'offres ?",
+    "answer": "L'avis d'appel d'offres, le cahier des prescriptions spéciales, le modèle d'acte d'engagement, le modèle de bordereau des prix et du détail estimatif, le modèle de déclaration sur l'honneur, le règlement de la consultation et le contrat de maintenance",
+    "document": "RC",
+    "page": 4,
+    "passage": "ARTICLE 6 : COMPOSITION DU DOSSIER D'APPEL D'OFFRES",
+    "type": "liste"
+  },
+  {
+    "id": "q09",
+    "question": "Au plus tard combien de jours avant l'ouverture des plis peut-on modifier le dossier d'appel d'offres ?",
+    "answer": "Sept jours",
+    "document": "RC",
+    "page": 4,
+    "passage": "au plus tard sept jours avant la date de la séance d'ouverture des plis",
+    "type": "delai"
+  },
+  {
+    "id": "q10",
+    "question": "Quel délai minimum doit s'écouler avant la séance d'ouverture des plis quand un avis rectificatif est publié ?",
+    "answer": "Dix jours",
+    "document": "RC",
+    "page": 4,
+    "passage": "qu'après l'expiration d'un délai minimum de dix jours",
+    "type": "delai"
+  },
+  {
+    "id": "q11",
+    "question": "Que doit contenir le dossier technique ?",
+    "answer": "Une note indiquant les moyens humains et techniques du concurrent et, le cas échéant, les prestations qu'il a exécutées",
+    "document": "RC",
+    "page": 4,
+    "passage": "Une note indiquant les moyens humains et techniques du concurrent",
+    "type": "piece_technique"
+  },
+  {
+    "id": "q12",
+    "question": "Que devient une copie non certifiée conforme à l'original ?",
+    "answer": "Elle n'est pas prise en considération",
+    "document": "RC",
+    "page": 4,
+    "passage": "Toute copie non certifiée conforme à l'originale ne sera pas prise en considération",
+    "type": "regle"
   }
 ]

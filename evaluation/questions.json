@@ -296,9 +296,63 @@
     "passage": "le maître d'ouvrage saisit les concurrents concernés, avant l'expiration de ce délai, par voie électronique",
     "type": "procedure"
   },
-  {
+    {
     "id": "q34",
-    "question": "TA QUESTION VERIFIEE ICI ?",
+    "question": "Quel est le délai de garantie ?",
+    "answer": "12 (douze) mois à compter de la date de la réception provisoire",
+    "document": "CPS",
+    "page": 10,
+    "passage": "le délai de garantie est fixé à 12 (douze) mois à compter de la date de la réception provisoire",
+    "type": "delai"
+  },
+  {
+    "id": "q35",
+    "question": "Quel est le délai d'exécution du marché ?",
+    "answer": "Trois (3) mois, à compter du lendemain de la date indiquée sur l'ordre de service",
+    "document": "CPS",
+    "page": 6,
+    "passage": "conformément au délai de trois (3) mois",
+    "type": "delai"
+  },
+  {
+    "id": "q36",
+    "question": "Dans quel délai maximum l'approbation du marché doit-elle être notifiée ?",
+    "answer": "Soixante (60) jours à compter de la date d'ouverture des plis",
+    "document": "CPS",
+    "page": 5,
+    "passage": "dans un délai maximum de soixante (60) jours à compter de la date d'ouverture des plis",
+    "type": "delai"
+  },
+  {
+    "id": "q37",
+    "question": "À partir de quand commence la maintenance ?",
+    "answer": "Après l'expiration du délai de garantie",
+    "document": "CPS",
+    "page": 12,
+    "passage": "la maintenance commence après l'expiration du délai de garantie",
+    "type": "regle"
+  },
+  {
+    "id": "q38",
+    "question": "Quelle est la durée du contrat de maintenance et ses conditions de renouvellement ?",
+    "answer": "Un (1) an renouvelable par tacite reconduction, pour une période de trois (3) ans",
+    "document": "CPS",
+    "page": 12,
+    "passage": "une durée d'un (1) an renouvelable par tacite reconduction d'année en année pour une période de trois (3) ans",
+    "type": "delai"
+  },
+  {
+    "id": "q39",
+    "question": "Dans quel document le CPS renvoie-t-il pour le délai de garantie ?",
+    "answer": "À l'article 75 du CCAG-Travaux",
+    "document": "CPS",
+    "page": 10,
+    "passage": "Conformément à l'article 75 du CCAG-Travaux",
+    "type": "reference"
+  },
+  {
+    "id": "q40",
+    "question": "Une vraie question vérifiée ?",
     "answer": null,
     "document": null,
     "page": null,

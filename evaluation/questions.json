@@ -106,5 +106,113 @@
     "page": 4,
     "passage": "Toute copie non certifiée conforme à l'originale ne sera pas prise en considération",
     "type": "regle"
+  },
+    {
+    "id": "q13",
+    "question": "Qui est le maître d'ouvrage du marché ?",
+    "answer": "Le Groupement Sanitaire Territorial Casablanca-Settat, représenté par son Directeur Général",
+    "document": "RC",
+    "page": 2,
+    "passage": "est le Groupement Sanitaire Territorial Casablanca-Settat représenté par son Directeur Général",
+    "type": "entite"
+  },
+  {
+    "id": "q14",
+    "question": "L'appel d'offres est-il réparti en lots ?",
+    "answer": "Non, c'est un lot unique",
+    "document": "RC",
+    "page": 2,
+    "passage": "Le présent appel d'offres ouvert concerne un marché en lot unique.",
+    "type": "regle"
+  },
+  {
+    "id": "q15",
+    "question": "Combien de jours avant la séance d'ouverture des plis une demande d'éclaircissement doit-elle parvenir au maître d'ouvrage ?",
+    "answer": "Au moins sept jours avant",
+    "document": "RC",
+    "page": 5,
+    "passage": "au moins sept jours avant la date prévue pour la séance d'ouverture des plis",
+    "type": "delai"
+  },
+  {
+    "id": "q16",
+    "question": "Au plus tard combien de jours avant l'ouverture des plis le maître d'ouvrage doit-il répondre à une demande d'éclaircissement ?",
+    "answer": "Au plus tard trois jours avant",
+    "document": "RC",
+    "page": 5,
+    "passage": "au plus tard trois jours avant la date prévue pour la séance d'ouverture des plis",
+    "type": "delai"
+  },
+  {
+    "id": "q17",
+    "question": "Combien de chiffres après la virgule doivent comporter les prix unitaires du bordereau des prix ?",
+    "answer": "Deux",
+    "document": "RC",
+    "page": 6,
+    "passage": "avec deux chiffres après la virgule",
+    "type": "regle"
+  },
+  {
+    "id": "q18",
+    "question": "En cas de discordance entre le montant de l'acte d'engagement et celui du bordereau des prix, lequel est retenu ?",
+    "answer": "Le montant du bordereau des prix-détail estimatif",
+    "document": "RC",
+    "page": 6,
+    "passage": "le montant de ce dernier est tenu pour bon pour établir le montant réel de l'acte d'engagement",
+    "type": "regle"
+  },
+  {
+    "id": "q19",
+    "question": "Combien d'enveloppes électroniques le dossier de chaque concurrent contient-il ?",
+    "answer": "Deux : la première avec les pièces administratives et techniques, la deuxième avec l'offre financière",
+    "document": "RC",
+    "page": 6,
+    "passage": "le dossier présenté par chaque concurrent contient 2 enveloppes électroniques distinctes",
+    "type": "regle"
+  },
+  {
+    "id": "q20",
+    "question": "Quel est le numéro de l'arrêté relatif à la dématérialisation des procédures cité dans le règlement ?",
+    "answer": "n°1692-23 du 04 hija 1444 (23 juin 2023)",
+    "document": "RC",
+    "page": 6,
+    "passage": "n°1692-23 du 04 hija 1444 (23 juin 2023) relatif à la dématérialisation des procédures",
+    "type": "reference"
+  },
+  {
+    "id": "q21",
+    "question": "Où et quand la documentation technique doit-elle être déposée ?",
+    "answer": "Au service Bâtiments et Installations Techniques de la Direction Générale, au plus tard le jour ouvrable précédant l'ouverture des plis, ou remise séance tenante au président de la commission",
+    "document": "RC",
+    "page": 7,
+    "passage": "au plus tard le jour ouvrable précédant la date d'ouverture des plis ou remis séance tenante au président de la commission d'ouverture des plis",
+    "type": "delai"
+  },
+  {
+    "id": "q22",
+    "question": "En quelle langue doit être livrée la documentation technique ?",
+    "answer": "En français, ou à défaut accompagnée d'une traduction en français",
+    "document": "RC",
+    "page": 7,
+    "passage": "La documentation doit être livrée en langue française ou à défaut accompagnée d'une traduction en langue Française.",
+    "type": "regle"
+  },
+  {
+    "id": "q23",
+    "question": "Que devient un pli reçu après le jour et l'heure fixés ?",
+    "answer": "Il n'est pas admis",
+    "document": "RC",
+    "page": 7,
+    "passage": "Les plis reçus postérieurement au jour et à l'heure fixés ne sont pas admis.",
+    "type": "regle"
+  },
+  {
+    "id": "q24",
+    "question": "Une personne en liquidation judiciaire peut-elle participer à l'appel d'offres ?",
+    "answer": "Non",
+    "document": "RC",
+    "page": 2,
+    "passage": "Les personnes en liquidation judiciaire",
+    "type": "regle"
   }
 ]

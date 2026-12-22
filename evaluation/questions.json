@@ -350,13 +350,139 @@
     "passage": "Conformément à l'article 75 du CCAG-Travaux",
     "type": "reference"
   },
-  {
+    {
     "id": "q40",
+    "question": "Quel est le taux de l'avance forfaitaire accordée au titulaire du marché ?",
+    "answer": null,
+    "document": null,
+    "page": null,
+    "passage": null,
+    "type": "sans_reponse"
+  },
+  {
+    "id": "q41",
+    "question": "Les concurrents peuvent-ils proposer des variantes à l'offre de base ?",
+    "answer": null,
+    "document": null,
+    "page": null,
+    "passage": null,
+    "type": "sans_reponse"
+  },
+  {
+    "id": "q42",
+    "question": "Quelle est la juridiction d'arbitrage compétente en cas de litige ?",
+    "answer": null,
+    "document": null,
+    "page": null,
+    "passage": null,
+    "type": "sans_reponse"
+  },
+  {
+    "id": "q43",
     "question": "Une vraie question vérifiée ?",
     "answer": null,
     "document": null,
     "page": null,
     "passage": null,
     "type": "sans_reponse"
+  },
+    {
+    "id": "q44",
+    "question": "Quel est le montant du cautionnement définitif ?",
+    "answer": "Trois pour cent (3 %) du montant initial du marché",
+    "document": "CPS",
+    "page": 7,
+    "passage": "Le montant du cautionnement définitif est fixé à trois pour cent (3%) du montant initial du marché.",
+    "type": "montant"
+  },
+  {
+    "id": "q45",
+    "question": "Dans quel délai l'entrepreneur doit-il réaliser le cautionnement définitif, et que se passe-t-il sinon ?",
+    "answer": "Dans un délai de 20 jours suivant la notification de l'approbation du marché ; sinon le cautionnement provisoire reste acquis au maître d'ouvrage",
+    "document": "CPS",
+    "page": 7,
+    "passage": "dans un délai de 20 jours qui suivent la notification de l'approbation du présent marché, le montant du cautionnement provisoire fixé ci-dessus reste acquis au maître d'ouvrage",
+    "type": "delai"
+  },
+  {
+    "id": "q46",
+    "question": "Quel est le taux de la retenue de garantie et jusqu'à quel plafond croît-elle ?",
+    "answer": "10 % prélevés sur chaque acompte, jusqu'à ce qu'elle atteigne 7 % du montant initial du marché",
+    "document": "CPS",
+    "page": 7,
+    "passage": "Une retenue de garantie égale à dix pour cent (10%) sera prélevée sur le montant de chaque acompte à titre de garantie. Elle cessera de croître lorsqu'elle atteindra sept pour cent (7%) du montant initial du marché",
+    "type": "montant"
+  },
+  {
+    "id": "q47",
+    "question": "Quelle pénalité est appliquée en cas de retard dans l'exécution des prestations ?",
+    "answer": "1 ‰ (un pour mille) du montant du marché par jour calendrier de retard",
+    "document": "CPS",
+    "page": 9,
+    "passage": "une pénalité par jour calendrier de retard de 1‰ (un pour mille) du montant du marché modifié ou complété éventuellement par les avenants",
+    "type": "montant"
+  },
+  {
+    "id": "q48",
+    "question": "Quel est le plafond cumulé des pénalités de retard ?",
+    "answer": "Huit pour cent (8 %) du montant initial du marché modifié ou complété par les avenants",
+    "document": "CPS",
+    "page": 9,
+    "passage": "le montant cumulé de ces pénalités est plafonné à huit pour cent (8%) du montant initial du marché modifié ou complété éventuellement par les avenants",
+    "type": "montant"
+  },
+  {
+    "id": "q49",
+    "question": "À quoi s'applique la pénalité particulière de 500 DH par jour de calendrier ?",
+    "answer": "Au retard dans le dégagement, le nettoiement et la remise en état des emplacements mis à la disposition de l'entrepreneur, au-delà du délai de dix (10) jours suivant la réception de la mise en demeure",
+    "document": "CPS",
+    "page": 9,
+    "passage": "Une pénalité particulière de cinq cent (500) DH par jour de calendrier de retard sera appliquée à compter de la date d'expiration du délai indiqué plus haut.",
+    "type": "montant"
+  },
+  {
+    "id": "q50",
+    "question": "Que peut faire l'autorité compétente lorsque le plafond des pénalités est atteint ?",
+    "answer": "Résilier le marché après mise en demeure préalable",
+    "document": "CPS",
+    "page": 9,
+    "passage": "Lorsque le plafond des pénalités est atteint, l'autorité compétente est en droit de résilier le marché après mise en demeure préalable",
+    "type": "regle"
+  },
+  {
+    "id": "q51",
+    "question": "Le marché prévoit-il un acompte sur approvisionnements ?",
+    "answer": "Non, le marché ne prévoit pas d'acompte sur approvisionnements de matériaux et matières premières",
+    "document": "CPS",
+    "page": 9,
+    "passage": "Le présent marché ne prévoit pas d'acompte sur approvisionnements de matériaux et matières premières",
+    "type": "regle"
+  },
+  {
+    "id": "q52",
+    "question": "Quelle juridiction est compétente lorsque les litiges ne sont pas réglés à l'amiable ?",
+    "answer": "Les tribunaux administratifs compétents en la matière",
+    "document": "CPS",
+    "page": 11,
+    "passage": "ils sont soumis aux tribunaux administratifs compétents en la matière",
+    "type": "regle"
+  },
+  {
+    "id": "q53",
+    "question": "Dans quel délai les arrêts de chantier dus à un cas de force majeure doivent-ils être signalés, et comment ?",
+    "answer": "Dans un délai maximum de sept (7) jours, par lettre recommandée adressée au maître d'ouvrage",
+    "document": "CPS",
+    "page": 11,
+    "passage": "devront être signalés dans un délai maximum de sept (7) jours au Maître d'ouvrage par lettre recommandée",
+    "type": "delai"
+  },
+  {
+    "id": "q54",
+    "question": "Le marché est-il à prix forfaitaire ou à prix unitaires ?",
+    "answer": "À prix unitaires",
+    "document": "CPS",
+    "page": 7,
+    "passage": "Le présent marché est à prix unitaires",
+    "type": "regle"
   }
 ]

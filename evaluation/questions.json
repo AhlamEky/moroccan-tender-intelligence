@@ -214,5 +214,95 @@
     "page": 2,
     "passage": "Les personnes en liquidation judiciaire",
     "type": "regle"
+  },
+    {
+    "id": "q25",
+    "question": "Pendant combien de temps les concurrents restent-ils engagés par leurs offres ?",
+    "answer": "Soixante (60) jours à compter de la date d'ouverture des plis",
+    "document": "RC",
+    "page": 8,
+    "passage": "les concurrents resteront engagés par leurs offres pendant un délai de soixante (60) jours, à compter de la date d'ouverture des plis",
+    "type": "delai"
+  },
+  {
+    "id": "q26",
+    "question": "Sur quelle base le marché sera-t-il attribué ?",
+    "answer": "À l'offre économiquement la plus avantageuse, selon la combinaison du prix d'acquisition et du coût de la maintenance",
+    "document": "RC",
+    "page": 8,
+    "passage": "Le marché sera attribué au concurrent dont l'offre économiquement la plus avantageuse en tenant compte de la combinaison du prix d'acquisition et le coût de la maintenance",
+    "type": "critere"
+  },
+  {
+    "id": "q27",
+    "question": "Sur quelle durée le coût de la maintenance est-il pris en compte dans l'évaluation ?",
+    "answer": "3 ans",
+    "document": "RC",
+    "page": 8,
+    "passage": "le coût de la maintenance pendant 3 ans",
+    "type": "delai"
+  },
+  {
+    "id": "q28",
+    "question": "Dans quelle monnaie les prix des offres doivent-ils être exprimés ?",
+    "answer": "En dirham",
+    "document": "RC",
+    "page": 8,
+    "passage": "le dirham est la monnaie dans laquelle doivent être exprimés les prix des offres",
+    "type": "regle"
+  },
+  {
+    "id": "q29",
+    "question": "Dans quelles langues les pièces du dossier et les offres peuvent-elles être rédigées ?",
+    "answer": "En français ou en arabe",
+    "document": "RC",
+    "page": 8,
+    "passage": "est la langue française ou arabe",
+    "type": "regle"
+  },
+  {
+    "id": "q30",
+    "question": "Quel est le montant estimé du prix unitaire principal du groupe compresseur d'air médical ?",
+    "answer": "360 000,00 HT",
+    "document": "RC",
+    "page": 8,
+    "passage": "GROUPE COMPRESSEUR D'AIR MEDICAL 360 000.00",
+    "type": "montant"
+  },
+  {
+    "id": "q31",
+    "question": "Quels sont les prix unitaires principaux et leurs montants estimés HT ?",
+    "answer": "Groupe d'aspiration centralisée pour 24 postes : 272 000,00 ; groupe compresseur d'air médical : 360 000,00 ; travaux de génie civil complets : 30 500,00",
+    "document": "RC",
+    "page": 8,
+    "passage": "Les prix unitaires principaux sont comme suit",
+    "type": "tableau"
+  },
+  {
+    "id": "q32",
+    "question": "En quelles phases l'examen des offres se déroule-t-il ?",
+    "answer": "Phase 1 : conformité des documentations techniques. Phase 2 : examen des offres financières des concurrents retenus à l'issue de la phase 1",
+    "document": "RC",
+    "page": 8,
+    "passage": "Phase 1 : La conformité des documentations techniques. Phase 2 : L'examen des offres financières",
+    "type": "procedure"
+  },
+  {
+    "id": "q33",
+    "question": "Que fait le maître d'ouvrage si la commission ne peut pas choisir pendant le délai de validité des offres ?",
+    "answer": "Il saisit les concurrents avant l'expiration du délai, par voie électronique, pour leur demander une prorogation de la validité de leurs offres",
+    "document": "RC",
+    "page": 8,
+    "passage": "le maître d'ouvrage saisit les concurrents concernés, avant l'expiration de ce délai, par voie électronique",
+    "type": "procedure"
+  },
+  {
+    "id": "q34",
+    "question": "TA QUESTION VERIFIEE ICI ?",
+    "answer": null,
+    "document": null,
+    "page": null,
+    "passage": null,
+    "type": "sans_reponse"
   }
 ]

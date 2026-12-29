@@ -6,7 +6,8 @@
     "document": "AVIS_AO",
     "page": 1,
     "passage": "Le cautionnement provisoire est fixé comme suit : 16 000,00 DHS (Seize mille Dirhams)",
-    "type": "montant"
+    "type": "montant",
+    "autres_sources": [{"document": "CPS", "page": 7}]
   },
   {
     "id": "q02",

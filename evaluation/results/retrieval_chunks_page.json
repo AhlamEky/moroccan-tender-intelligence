@@ -1,0 +1,236 @@
+{
+  "model": "intfloat/multilingual-e5-small",
+  "chunks": "chunks_page.json",
+  "n_questions": 50,
+  "recall": {
+    "@1": 0.54,
+    "@3": 0.7,
+    "@5": 0.86
+  },
+  "misses": [
+    {
+      "id": "q10",
+      "question": "Quel délai minimum doit s'écouler avant la séance d'ouverture des plis quand un avis rectificatif est publié ?",
+      "attendu": [
+        [
+          "RC",
+          4
+        ]
+      ],
+      "trouve": [
+        [
+          "RC",
+          5
+        ],
+        [
+          "CPS",
+          12
+        ],
+        [
+          "RC",
+          8
+        ],
+        [
+          "CPS",
+          9
+        ],
+        [
+          "CPS",
+          5
+        ]
+      ]
+    },
+    {
+      "id": "q13",
+      "question": "Qui est le maître d'ouvrage du marché ?",
+      "attendu": [
+        [
+          "RC",
+          2
+        ]
+      ],
+      "trouve": [
+        [
+          "CPS",
+          6
+        ],
+        [
+          "RC",
+          5
+        ],
+        [
+          "CPS",
+          11
+        ],
+        [
+          "CPS",
+          10
+        ],
+        [
+          "CPS",
+          5
+        ]
+      ]
+    },
+    {
+      "id": "q24",
+      "question": "Une personne en liquidation judiciaire peut-elle participer à l'appel d'offres ?",
+      "attendu": [
+        [
+          "RC",
+          2
+        ]
+      ],
+      "trouve": [
+        [
+          "RC",
+          4
+        ],
+        [
+          "RC",
+          5
+        ],
+        [
+          "CPS",
+          10
+        ],
+        [
+          "CPS",
+          9
+        ],
+        [
+          "RC",
+          8
+        ]
+      ]
+    },
+    {
+      "id": "q26",
+      "question": "Sur quelle base le marché sera-t-il attribué ?",
+      "attendu": [
+        [
+          "RC",
+          8
+        ]
+      ],
+      "trouve": [
+        [
+          "CPS",
+          11
+        ],
+        [
+          "RC",
+          5
+        ],
+        [
+          "RC",
+          6
+        ],
+        [
+          "CPS",
+          5
+        ],
+        [
+          "CPS",
+          10
+        ]
+      ]
+    },
+    {
+      "id": "q34",
+      "question": "Quel est le délai de garantie ?",
+      "attendu": [
+        [
+          "CPS",
+          10
+        ]
+      ],
+      "trouve": [
+        [
+          "CPS",
+          9
+        ],
+        [
+          "CPS",
+          12
+        ],
+        [
+          "RC",
+          8
+        ],
+        [
+          "CPS",
+          11
+        ],
+        [
+          "CPS",
+          5
+        ]
+      ]
+    },
+    {
+      "id": "q39",
+      "question": "Dans quel document le CPS renvoie-t-il pour le délai de garantie ?",
+      "attendu": [
+        [
+          "CPS",
+          10
+        ]
+      ],
+      "trouve": [
+        [
+          "CPS",
+          12
+        ],
+        [
+          "RC",
+          4
+        ],
+        [
+          "CPS",
+          9
+        ],
+        [
+          "RC",
+          7
+        ],
+        [
+          "RC",
+          8
+        ]
+      ]
+    },
+    {
+      "id": "q45",
+      "question": "Quel est le taux de la retenue de garantie et jusqu'à quel plafond croît-elle ?",
+      "attendu": [
+        [
+          "CPS",
+          7
+        ]
+      ],
+      "trouve": [
+        [
+          "CPS",
+          12
+        ],
+        [
+          "CPS",
+          9
+        ],
+        [
+          "CPS",
+          8
+        ],
+        [
+          "CPS",
+          16
+        ],
+        [
+          "CPS",
+          17
+        ]
+      ]
+    }
+  ]
+}

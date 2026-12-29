@@ -1,0 +1,108 @@
+{
+  "model": "intfloat/multilingual-e5-small",
+  "chunks": "chunks_800.json",
+  "n_questions": 50,
+  "recall": {
+    "@1": 0.74,
+    "@3": 0.88,
+    "@5": 0.94
+  },
+  "misses": [
+    {
+      "id": "q13",
+      "question": "Qui est le maître d'ouvrage du marché ?",
+      "attendu": [
+        [
+          "RC",
+          2
+        ]
+      ],
+      "trouve": [
+        [
+          "CPS",
+          6
+        ],
+        [
+          "CPS",
+          8
+        ],
+        [
+          "RC",
+          5
+        ],
+        [
+          "CPS",
+          10
+        ],
+        [
+          "CPS",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "q20",
+      "question": "Quel est le numéro de l'arrêté relatif à la dématérialisation des procédures cité dans le règlement ?",
+      "attendu": [
+        [
+          "RC",
+          6
+        ]
+      ],
+      "trouve": [
+        [
+          "CPS",
+          4
+        ],
+        [
+          "CPS",
+          5
+        ],
+        [
+          "RC",
+          7
+        ],
+        [
+          "CPS",
+          9
+        ],
+        [
+          "RC",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "q26",
+      "question": "Sur quelle base le marché sera-t-il attribué ?",
+      "attendu": [
+        [
+          "RC",
+          8
+        ]
+      ],
+      "trouve": [
+        [
+          "CPS",
+          11
+        ],
+        [
+          "RC",
+          2
+        ],
+        [
+          "RC",
+          6
+        ],
+        [
+          "CPS",
+          7
+        ],
+        [
+          "CPS",
+          5
+        ]
+      ]
+    }
+  ]
+}

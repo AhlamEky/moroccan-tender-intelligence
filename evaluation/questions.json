@@ -32,7 +32,7 @@
     "answer": "Le modèle 9-1 prévu par l'arrêté n°1689-23 du 14 hijja 1444 (3 juillet 2023)",
     "document": "RC",
     "page": 3,
-    "passage": "La déclaration sur l'honneur (selon le modèle 9-1 prévu par l'arrêté du Ministre délégué ... n°1689-23 ...)",
+    "passage": "La déclaration sur l'honneur (selon le modèle 9-1 prévu par l'arrêté du Ministre délégué auprès de",
     "type": "piece_administrative"
   },
   {
@@ -267,7 +267,8 @@
     "document": "RC",
     "page": 8,
     "passage": "GROUPE COMPRESSEUR D'AIR MEDICAL 360 000.00",
-    "type": "montant"
+    "type": "montant",
+    "autres_sources": [{"document": "CPS", "page": 7}]
   },
   {
     "id": "q31",
@@ -276,7 +277,8 @@
     "document": "RC",
     "page": 8,
     "passage": "Les prix unitaires principaux sont comme suit",
-    "type": "tableau"
+    "type": "tableau",
+    "autres_sources": [{"document": "CPS", "page": 7}]
   },
   {
     "id": "q32",
@@ -370,24 +372,17 @@
   },
   {
     "id": "q42",
-    "question": "Quelle est la juridiction d'arbitrage compétente en cas de litige ?",
+    "question": "Quel est le taux des intérêts moratoires applicables en cas de retard de paiement par le maître d'ouvrage ?",
     "answer": null,
     "document": null,
     "page": null,
     "passage": null,
-    "type": "sans_reponse"
+    "type": "sans_reponse",
+    "note": "Piège : le CPS cite un texte sur les intérêts moratoires (p. 5) mais ne donne aucun taux."
   },
-  {
-    "id": "q43",
-    "question": "Une vraie question vérifiée ?",
-    "answer": null,
-    "document": null,
-    "page": null,
-    "passage": null,
-    "type": "sans_reponse"
-  },
+  
     {
-    "id": "q44",
+    "id": "q43",
     "question": "Quel est le montant du cautionnement définitif ?",
     "answer": "Trois pour cent (3 %) du montant initial du marché",
     "document": "CPS",
@@ -396,7 +391,7 @@
     "type": "montant"
   },
   {
-    "id": "q45",
+    "id": "q44",
     "question": "Dans quel délai l'entrepreneur doit-il réaliser le cautionnement définitif, et que se passe-t-il sinon ?",
     "answer": "Dans un délai de 20 jours suivant la notification de l'approbation du marché ; sinon le cautionnement provisoire reste acquis au maître d'ouvrage",
     "document": "CPS",
@@ -405,7 +400,7 @@
     "type": "delai"
   },
   {
-    "id": "q46",
+    "id": "q45",
     "question": "Quel est le taux de la retenue de garantie et jusqu'à quel plafond croît-elle ?",
     "answer": "10 % prélevés sur chaque acompte, jusqu'à ce qu'elle atteigne 7 % du montant initial du marché",
     "document": "CPS",
@@ -414,7 +409,7 @@
     "type": "montant"
   },
   {
-    "id": "q47",
+    "id": "q46",
     "question": "Quelle pénalité est appliquée en cas de retard dans l'exécution des prestations ?",
     "answer": "1 ‰ (un pour mille) du montant du marché par jour calendrier de retard",
     "document": "CPS",
@@ -423,7 +418,7 @@
     "type": "montant"
   },
   {
-    "id": "q48",
+    "id": "q47",
     "question": "Quel est le plafond cumulé des pénalités de retard ?",
     "answer": "Huit pour cent (8 %) du montant initial du marché modifié ou complété par les avenants",
     "document": "CPS",
@@ -432,7 +427,7 @@
     "type": "montant"
   },
   {
-    "id": "q49",
+    "id": "q48",
     "question": "À quoi s'applique la pénalité particulière de 500 DH par jour de calendrier ?",
     "answer": "Au retard dans le dégagement, le nettoiement et la remise en état des emplacements mis à la disposition de l'entrepreneur, au-delà du délai de dix (10) jours suivant la réception de la mise en demeure",
     "document": "CPS",
@@ -441,7 +436,7 @@
     "type": "montant"
   },
   {
-    "id": "q50",
+    "id": "q49",
     "question": "Que peut faire l'autorité compétente lorsque le plafond des pénalités est atteint ?",
     "answer": "Résilier le marché après mise en demeure préalable",
     "document": "CPS",
@@ -450,7 +445,7 @@
     "type": "regle"
   },
   {
-    "id": "q51",
+    "id": "q50",
     "question": "Le marché prévoit-il un acompte sur approvisionnements ?",
     "answer": "Non, le marché ne prévoit pas d'acompte sur approvisionnements de matériaux et matières premières",
     "document": "CPS",
@@ -459,7 +454,7 @@
     "type": "regle"
   },
   {
-    "id": "q52",
+    "id": "q51",
     "question": "Quelle juridiction est compétente lorsque les litiges ne sont pas réglés à l'amiable ?",
     "answer": "Les tribunaux administratifs compétents en la matière",
     "document": "CPS",
@@ -468,7 +463,7 @@
     "type": "regle"
   },
   {
-    "id": "q53",
+    "id": "q52",
     "question": "Dans quel délai les arrêts de chantier dus à un cas de force majeure doivent-ils être signalés, et comment ?",
     "answer": "Dans un délai maximum de sept (7) jours, par lettre recommandée adressée au maître d'ouvrage",
     "document": "CPS",
@@ -477,12 +472,21 @@
     "type": "delai"
   },
   {
-    "id": "q54",
+    "id": "q53",
     "question": "Le marché est-il à prix forfaitaire ou à prix unitaires ?",
     "answer": "À prix unitaires",
     "document": "CPS",
     "page": 7,
     "passage": "Le présent marché est à prix unitaires",
     "type": "regle"
+  },
+  {
+    "id": "q54",
+    "question": "Quelle est la date d'ouverture des plis ?",
+    "answer": "10/12/2026",
+    "document": "AVIS_AO",
+    "page": 1,
+    "passage": "écriture manuscrite en tête du texte, après « Le »",
+    "type": "manuscrit"
   }
 ]

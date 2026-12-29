@@ -110,3 +110,35 @@ Limite du protocole : le test cherche des sous-chaînes. Il ne détecte pas les 
 
 #
 - RC page 9 : page de signatures (titre, objet, cadre « lu et accepté », tampons et signatures, date de tampon). Peu de contenu informatif. Contient des noms de personnes issus des tampons : texte OCR non publié. À étiqueter ou exclure lors de l'indexation.
+
+### 5. Jeu de questions (phase 1)
+
+Fichier : `evaluation/questions.json`, 54 questions annotées sur le dossier de consultation 138/2026/GST-CS-R1 (avis, règlement de consultation, CPS).
+
+Chaque question contient : la réponse attendue, le document, la page, le passage exact et un type.
+
+Répartition par type :
+
+| Type | Nombre |
+|---|---|
+| Délai | 15 |
+| Règle | 15 |
+| Montant | 9 |
+| Sans réponse | 3 |
+| Pièce administrative | 2 |
+| Référence | 2 |
+| Procédure | 2 |
+| Autres (liste, pièce technique, entité, critère, tableau) | 5 |
+| Manuscrit | 1 |
+
+Les 3 questions sans réponse portent sur des informations absentes du dossier (avance forfaitaire, variantes, taux des intérêts moratoires). L'absence a été vérifiée par recherche de mots-clés dans les textes OCR et dans les PDF, puis par lecture des articles concernés.
+
+### Limites
+
+- Une seule consultation (138/2026) : les résultats ne se généralisent pas à d'autres dossiers.
+- Le RC contient deux articles numérotés « 13 » (dépôt des plis, p. 7 ; prix unitaires principaux, p. 8).
+- Le CPS désigne la même personne par plusieurs termes (entrepreneur, prestataire de services, titulaire, fournisseur).
+- Des informations apparaissent dans deux documents (par exemple les prix unitaires principaux, RC p. 8 et CPS p. 7) : une citation de l'un ou de l'autre est correcte.
+- Réponses et passages relus à la main sur les PDF par une seule personne, sans seconde annotation.
+- La vérification des questions sans réponse repose sur des mots-clés : un synonyme non testé pourrait cacher une réponse.
+- Une question porte sur une date manuscrite (ouverture des plis), que l'OCR ne lit pas.

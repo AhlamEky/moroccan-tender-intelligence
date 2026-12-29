@@ -4,7 +4,10 @@ Assistant d'analyse des appels d'offres marocains (français / arabe).
 Objectif : extraire les informations clés d'un dossier de consultation, les citer avec leur page source, et signaler ce qui nécessite une vérification humaine.
 
 ## Statut
-Phase 0 terminée : POC d'extraction documentaire. Phase 1 (OCR complet + jeu de questions) à venir.
+## Statut
+- Phase 0 terminée : POC d'extraction documentaire (OCR français et arabe).
+- Phase 1 en cours : OCR complet de l'avis, du RC et du CPS (dossier 138/2026), et jeu de 54 questions annotées (`evaluation/questions.json`).
+- Prochaine étape : RAG minimal (découpage, embeddings, recherche) et mesure du Recall@5.
 
 ## Résultats de la phase 0
 

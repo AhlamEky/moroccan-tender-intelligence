@@ -107,3 +107,6 @@ Limite du protocole : le test cherche des sous-chaînes. Il ne détecte pas les 
 - Fait manquant : la date d'ouverture des plis, écrite au stylo. L'OCR la lit comme du bruit.
 - Reproductibilité : régénération du fichier avec la même commande, résultat identique.
 - Limite du protocole : le test cherche des sous-chaînes ; il ne détecte pas les caractères ajoutés autour.
+
+#
+- RC page 9 : page de signatures (titre, objet, cadre « lu et accepté », tampons et signatures, date de tampon). Peu de contenu informatif. Contient des noms de personnes issus des tampons : texte OCR non publié. À étiqueter ou exclure lors de l'indexation.

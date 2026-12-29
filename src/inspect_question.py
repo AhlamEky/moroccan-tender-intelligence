@@ -21,3 +21,12 @@ for rank, j in enumerate(np.argsort(-scores)[:5], start=1):
     c = chunks[j]
     print(f"\n#{rank} {c['document']} p.{c['page']} score={scores[j]:.3f}")
     print(c["text"][:300])
+
+gold = {(q["document"], q["page"])}
+for src in q.get("autres_sources", []):
+    gold.add((src["document"], src["page"]))
+for rank, j in enumerate(np.argsort(-scores), start=1):
+    if (chunks[j]["document"], chunks[j]["page"]) in gold:
+        print(f"\nBON PASSAGE : rang {rank}, score={scores[j]:.3f}")
+        print(chunks[j]["text"][:300])
+        break

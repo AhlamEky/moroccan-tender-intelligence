@@ -142,3 +142,33 @@ Les 3 questions sans réponse portent sur des informations absentes du dossier (
 - Réponses et passages relus à la main sur les PDF par une seule personne, sans seconde annotation.
 - La vérification des questions sans réponse repose sur des mots-clés : un synonyme non testé pourrait cacher une réponse.
 - Une question porte sur une date manuscrite (ouverture des plis), que l'OCR ne lit pas.
+
+##
+Un tableau avec : modèle, découpage, Recall@1, @3, @5, les ratés et leur cause quand tu l'as vérifiée. Ajoute les limites ci-dessus (questions écrites depuis les passages, un seul dossier, annotation par une seule personne). Mets aussi dans le README une ligne de résultat avec le nombre de questions, pas seulement le pourcentage.
+
+### 6. Recherche de passages : premier essai
+
+Protocole : modèle `intfloat/multilingual-e5-small`, similarité cosinus calculée avec numpy (pas de FAISS à ce stade, le corpus est petit). 50 questions évaluées (54 moins 3 sans réponse et 1 manuscrite). Une question est réussie si l'une des k premières pages distinctes retournées est la page annotée du bon document, ou une page listée dans `autres_sources`. Les résultats détaillés sont dans `evaluation/results/`.
+
+| Découpage | Passages | Recall@1 | Recall@3 | Recall@5 |
+|---|---|---|---|---|
+| Une page = un passage | 28 | 0,54 | 0,70 | 0,86 |
+| 800 caractères, chevauchement 150 | 105 | 0,74 | 0,88 | 0,94 |
+
+Questions manquées à @5 :
+- une page par passage : q10, q13, q24, q26, q34, q39, q45 ;
+- 800 caractères : q13, q20, q26.
+
+Le découpage à 800 caractères corrige 5 des 7 échecs, mais en introduit un nouveau (q20, numéro d'arrêté de dématérialisation).
+
+### Diagnostic de deux échecs (q13, q26)
+
+Dans les deux cas, le bon passage n'est pas dans le top 5 et les 5 scores sont très proches (écart d'environ 0,01). Pour q13, les passages retournés citent « maître d'ouvrage » dans d'autres contextes. Pour q26, ils portent sur d'autres articles (résiliation, exclusions, visite des lieux) alors que la page attendue contient le mot « attribué ». Piste à tester : recherche par mots-clés combinée aux embeddings.
+
+### Limites
+
+- Les questions ont été écrites en lisant les pages du dossier, elles reprennent donc en partie le vocabulaire des passages : les scores sont probablement optimistes pour de vraies questions d'utilisateurs.
+- Un seul dossier, 50 questions, une seule annotatrice.
+- Un seul modèle et une seule taille de passage testés (800 caractères).
+- La mesure vérifie la page retrouvée, pas la justesse de la réponse finale.
+- Une première version du script comptait des passages et non des pages distinctes, ce qui favorisait le découpage fin : ces chiffres ne sont pas conservés.

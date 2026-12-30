@@ -172,3 +172,14 @@ Dans les deux cas, le bon passage n'est pas dans le top 5 et les 5 scores sont t
 - Un seul modèle et une seule taille de passage testés (800 caractères).
 - La mesure vérifie la page retrouvée, pas la justesse de la réponse finale.
 - Une première version du script comptait des passages et non des pages distinctes, ce qui favorisait le découpage fin : ces chiffres ne sont pas conservés.
+
+### Diagnostic de deux échecs (q13, q26) : rang du bon passage
+
+| Question | Rang du bon passage | Score du bon passage | Score du 5e |
+|---|---|---|---|
+| q13 (maître d'ouvrage) | 20 | 0,809 | 0,830 |
+| q26 (base d'attribution) | 12 | 0,817 | 0,824 |
+
+Les scores des 20 premiers passages tiennent dans un intervalle d'environ 0,03 : l'ordre est peu discriminant sur ce corpus où presque chaque phrase parle de « maître d'ouvrage », de « marché » et d'« article ». Pour q26, le passage retourné en premier traite de la résiliation et le passage attendu (qui contient « attribué ») est au rang 12 : une recherche par mots-clés est testée ensuite.
+
+Pour q13, le passage RC-p2-2 (800 caractères) commence par la fin de l'article 1 et contient la phrase sur le maître d'ouvrage (article 3) en fin de passage. Le découpage à longueur fixe mélange plusieurs articles dans un même passage, ce qui dilue la phrase utile. Piste : découper par article (titre « ARTICLE n : ... »).

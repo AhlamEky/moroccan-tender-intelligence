@@ -182,4 +182,14 @@ Dans les deux cas, le bon passage n'est pas dans le top 5 et les 5 scores sont t
 
 Les scores des 20 premiers passages tiennent dans un intervalle d'environ 0,03 : l'ordre est peu discriminant sur ce corpus où presque chaque phrase parle de « maître d'ouvrage », de « marché » et d'« article ». Pour q26, le passage retourné en premier traite de la résiliation et le passage attendu (qui contient « attribué ») est au rang 12 : une recherche par mots-clés est testée ensuite.
 
-Pour q13, le passage RC-p2-2 (800 caractères) commence par la fin de l'article 1 et contient la phrase sur le maître d'ouvrage (article 3) en fin de passage. Le découpage à longueur fixe mélange plusieurs articles dans un même passage, ce qui dilue la phrase utile. Piste : découper par article (titre « ARTICLE n : ... »).
+Pour q13, le passage RC-p2-2 contient le titre « ARTICLE 3 : MAITRE D'OUVRAGE » et la phrase utile, mais aussi la fin de l'article 1, l'article 2 et le début de l'article 4. Il est classé 20e par les embeddings : un passage de 800 caractères qui mélange quatre articles semble diluer la phrase utile (hypothèse non vérifiée). Piste : découper par article.
+
+### Comparaison embeddings, BM25 et fusion (passages de 800 caractères, 50 questions)
+
+| Méthode | Recall@1 | Recall@3 | Recall@5 | Manquées à @5 |
+|---|---|---|---|---|
+| Embeddings (multilingual-e5-small) | 0,74 | 0,88 | 0,94 | q13, q20, q26 |
+| BM25 (mots-clés) | 0,80 | 0,98 | 0,98 | q11 |
+| Hybride (fusion de rangs, k=60) | 0,84 | 0,92 | 0,98 | q11 |
+
+BM25 retrouve q13, q20 et q26, qui contiennent des termes précis (maître d'ouvrage, numéro d'arrêté, « attribué »). Limite : les questions ont été écrites en lisant les mêmes documents et reprennent leur vocabulaire, ce qui favorise la recherche par mots-clés. À tester sur des questions reformulées par une autre personne.

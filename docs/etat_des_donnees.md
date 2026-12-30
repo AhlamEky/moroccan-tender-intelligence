@@ -193,3 +193,6 @@ Pour q13, le passage RC-p2-2 contient le titre « ARTICLE 3 : MAITRE D'OUVRAGE �
 | Hybride (fusion de rangs, k=60) | 0,84 | 0,92 | 0,98 | q11 |
 
 BM25 retrouve q13, q20 et q26, qui contiennent des termes précis (maître d'ouvrage, numéro d'arrêté, « attribué »). Limite : les questions ont été écrites en lisant les mêmes documents et reprennent leur vocabulaire, ce qui favorise la recherche par mots-clés. À tester sur des questions reformulées par une autre personne.
+
+#
+Pour q11 (« Que doit contenir le dossier technique ? »), BM25 place le bon passage au rang 10. Les passages mieux classés parlent aussi de « dossier technique » dans d'autres contextes (enveloppes électroniques, documentation technique, intro de l'article 5). Question ambiguë par vocabulaire répété.
